@@ -1,6 +1,10 @@
 ### next
 
-* Upgraded PostgreSQL to 18.7 (#47)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.18.0 (7 December 2026)
+
+* Upgraded PostgreSQL to 18.7 ([#47](https://github.com/hausgold/alarmable/pull/47))
 
 ### 2.17.0 (28 September 2026)
 
