@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#48)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.19.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#48](https://github.com/hausgold/alarmable/pull/48))
 
 ### 2.18.0 (7 December 2026)
 
